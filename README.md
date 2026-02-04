@@ -2,7 +2,7 @@
 
 A full-stack application featuring a scalable REST API backend (Node.js/Express) and a modern React frontend. Key features include JWT-based Authentication, Role-Based Access Control (RBAC), and Task management CRUD operations.
 
-## 🚀 Tech Stack
+## Tech Stack
 
 ### Backend
 - **Runtime**: Node.js
@@ -20,7 +20,7 @@ A full-stack application featuring a scalable REST API backend (Node.js/Express)
 - **State/Routing**: React Router DOM & Context API (if needed)
 - **HTTP Client**: Axios
 
-## ✨ Features
+##  Features
 
 - **User Authentication**: Secure Register and Login flows using HTTP-only practices basics (JWT storage in this demo is via localStorage for simplicity).
 - **RBAC (Role-Based Access Control)**: Middleware to protect routes based on user roles (`USER`, `ADMIN`).
@@ -28,12 +28,12 @@ A full-stack application featuring a scalable REST API backend (Node.js/Express)
 - **Protected Routes**: Frontend guards to prevent unauthorized access to the Dashboard.
 - **API Documentation**: Interactive Swagger/OpenAPI documentation.
 
-## 🛠️ Prerequisites
+##  Prerequisites
 
 - **Node.js** (v18 or higher recommended)
 - **npm** (comes with Node.js)
 
-## 📦 Installation & Setup
+##  Installation & Setup
 
 ### 1. Backend Setup (Server)
 
@@ -82,7 +82,7 @@ npm run dev
 ```
 - Client URL: `http://localhost:5173`
 
-## 📖 Usage Guide
+##  Usage Guide
 
 1.  **Register a User**: Open the Frontend URL (`http://localhost:5173`). You will be redirected to `/login`. Click "Register" to create a new account.
 2.  **Login**: Use your credentials to log in. You will receive a JWT token (stored in localStorage).
@@ -92,7 +92,7 @@ npm run dev
     - **Delete Task**: specific tasks can be removed.
 4.  **Logout**: Click the Logout button to clear your session and return to the login screen.
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 root/
@@ -115,7 +115,7 @@ root/
 └── README.md
 ```
 
-## 🔒 Security Notes
+##  Security Notes
 
 - **Passwords** are hashed using `bcryptjs` before storage.
 - **API Endpoints** are protected using a JWT verification middleware.
